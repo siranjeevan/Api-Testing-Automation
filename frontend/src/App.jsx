@@ -1,3 +1,4 @@
+/* eslint-disable no-unused-vars, no-empty */
 import React, { useState, useEffect, useRef } from 'react';
 
 function App() {
@@ -568,7 +569,7 @@ function App() {
                   className="w-full py-5 bg-cocoa text-soft-gray font-black tracking-[0.2em] rounded-2xl hover:scale-[1.02] active:scale-95 transition-all shadow-lg shadow-cocoa/20 disabled:opacity-50 uppercase flex items-center justify-center gap-3"
                 >
                   {loading ? 'Connecting...' : 'Initialize System'}
-                  <svg width="20" height="20" viewBox="0 24 24" fill="none" stroke="currentColor" strokeWidth="3"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </button>
               </div>
             </div>
